@@ -1,0 +1,14 @@
+# Guilherme Oliveira
+
+> Senior Unity Developer · VR/XR, em Sorocaba (SP, Brasil). Portfólio com 33 projetos de jogos, simuladores e aplicações para PC, mobile, web, realidade virtual e aumentada.
+
+## Portfólio
+
+- [Portfólio (português)](https://www.guilherme-oliveira.com/web/): bio, números e todos os projetos
+- [Portfolio (English)](https://www.guilherme-oliveira.com/web/en/): bio, numbers and all projects
+- [Mapa do site](https://www.guilherme-oliveira.com/web/sitemap.xml): o endereço de cada projeto, nos dois idiomas
+- [Versão Unity WebGL](https://www.guilherme-oliveira.com/): o portfólio original, feito em Unity
+
+## Contato
+
+- [LinkedIn](https://www.linkedin.com/in/guilherme-peres-oliveira/)
