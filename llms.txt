@@ -4,10 +4,10 @@
 
 ## Portfólio
 
-- [Portfólio (português)](https://www.guilherme-oliveira.com/web/): bio, números e todos os projetos
-- [Portfolio (English)](https://www.guilherme-oliveira.com/web/en/): bio, numbers and all projects
-- [Mapa do site](https://www.guilherme-oliveira.com/web/sitemap.xml): o endereço de cada projeto, nos dois idiomas
-- [Versão Unity WebGL](https://www.guilherme-oliveira.com/): o portfólio original, feito em Unity
+- [Portfólio (português)](https://www.guilherme-oliveira.com/): bio e todos os projetos
+- [Portfolio (English)](https://www.guilherme-oliveira.com/en/): bio and all projects
+- [Mapa do site](https://www.guilherme-oliveira.com/sitemap.xml): o endereço de cada projeto, nos dois idiomas
+- [Versão Unity WebGL](https://www.guilherme-oliveira.com/unity/): o portfólio original, feito em Unity
 
 ## Contato
 
